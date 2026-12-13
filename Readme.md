@@ -157,6 +157,6 @@ python -m streamlit run streamlit_toxicity_app.py
 <h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
 
 **Bhavya Patela** <br>
-💼 Data Analyst <br>
+💼 Software Development Engineer <br>
 📧 Email: bhavyaatwork2026@gmail.com <br>
 🔗 [LinkedIn](https://www.linkedin.com/in/bhavya-patela-526a38322/)
